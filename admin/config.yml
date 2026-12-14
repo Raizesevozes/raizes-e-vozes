@@ -1,0 +1,109 @@
+# Painel do site Raízes e Vozes (Decap CMS)
+# >>> TROQUE a linha "repo" pelo seu usuário do GitHub e o nome do repositório <<<
+backend:
+  name: github
+  repo: SEU-USUARIO/raizes-e-vozes
+  branch: main
+  commit_messages:
+    create: "Painel: cria {{collection}} “{{slug}}”"
+    update: "Painel: atualiza {{collection}} “{{slug}}”"
+    delete: "Painel: apaga {{collection}} “{{slug}}”"
+    uploadMedia: "Painel: envia imagem {{path}}"
+    deleteMedia: "Painel: apaga imagem {{path}}"
+
+locale: pt
+logo_url: /img/logo.png
+site_url: /
+display_url: /
+
+media_folder: img/uploads
+public_folder: /img/uploads
+
+collections:
+  - name: conteudo
+    label: Conteúdo do site
+    editor:
+      preview: false
+    files:
+
+      # ---------------- VÍDEO DE APRESENTAÇÃO ----------------
+      - name: apresentacao
+        label: Vídeo de apresentação
+        file: conteudo/apresentacao.json
+        fields:
+          - {name: video, label: "Vídeo (MP4 vertical)", widget: file, required: false, choose_url: false,
+             hint: "Vertical 9:16, até 1 minuto e meio, MP4 de no máximo 25 MB. Com vídeo, ele toca direto no site."}
+          - {name: capa, label: Capa, widget: image, required: false, choose_url: false, hint: "Vertical 1080 x 1920, JPG até 400 KB."}
+          - {name: link, label: "Link do Instagram (opcional)", widget: string, required: false,
+             hint: "Use se preferir mandar a pessoa para o Reel em vez de tocar no site. Só vale quando não houver vídeo.",
+             pattern: ['^(https://.+)?$', "O link precisa começar com https://"]}
+          - {name: nome, label: Nome, widget: string, default: "Joanny"}
+          - {name: funcao, label: Função, widget: string, default: "Idealizadora e diretora geral"}
+          - {name: legenda, label: Legenda curta, widget: string, required: false}
+
+      # ---------------- EQUIPE ----------------
+      - name: equipe
+        label: Equipe
+        file: conteudo/equipe.json
+        fields:
+          - name: integrantes
+            label: Integrantes
+            label_singular: integrante
+            widget: list
+            summary: "{{fields.nome}} — {{fields.funcao}}"
+            hint: "Arraste para mudar a ordem em que aparecem no site."
+            fields:
+              - {name: foto, label: Foto, widget: image, required: false, choose_url: false,
+                 hint: "Quadrada, cerca de 1000 x 1000 px, JPG até 500 KB. Sem foto, o site mostra uma ilustração."}
+              - {name: nome, label: Nome, widget: string}
+              - {name: funcao, label: Função, widget: string, hint: "Ex.: Comunicadora, Cinegrafista, Diretora de marketing"}
+              - {name: grupo, label: Grupo, widget: select, default: "Comunicação",
+                 options: ["Coordenação", "Diretoria", "Comunicação", "Mídia", "Apoio"]}
+              - {name: descricao, label: Descrição curta, widget: text, hint: "Duas ou três linhas."}
+              - {name: instagram, label: Instagram pessoal, widget: string, required: false,
+                 hint: "Pode ser o @ (ex.: @fulano) ou o link do perfil. Vazio = não mostra."}
+              - {name: obs, label: "Observação (opcional)", widget: string, required: false, hint: "Aparece em letra pequena embaixo do card."}
+              - {name: exemplo, label: "É perfil de exemplo (fictício)?", widget: boolean, default: false,
+                 hint: "Deixe desligado para pessoas reais."}
+
+      # ---------------- SÉRIES ----------------
+      - name: series
+        label: Séries
+        file: conteudo/series.json
+        fields:
+          - name: series
+            label: Séries
+            label_singular: série
+            widget: list
+            summary: "{{fields.titulo}}"
+            hint: "Arraste para mudar a ordem do carrossel."
+            fields:
+              - {name: capa, label: Capa, widget: image, required: false, choose_url: false,
+                 hint: "Vertical 4:5, cerca de 1080 x 1350 px, JPG até 500 KB. Sem capa, o site gera uma arte."}
+              - {name: titulo, label: Nome da série, widget: string}
+              - {name: descricao, label: Descrição curta, widget: text}
+              - {name: link, label: Link do Instagram, widget: string, required: false,
+                 hint: "Cole o link do Reel ou do destaque (começa com https://). Vazio = mostra “Em breve”.",
+                 pattern: ['^(https://.+)?$', "O link precisa começar com https://"]}
+              - {name: exemplo, label: "É série de exemplo?", widget: boolean, default: false}
+
+      # ---------------- AGENDA ----------------
+      - name: agenda
+        label: Agenda
+        file: conteudo/agenda.json
+        fields:
+          - name: eventos
+            label: Eventos e coberturas
+            label_singular: evento
+            widget: list
+            summary: "{{fields.data}} · {{fields.titulo}}"
+            hint: "A ordem não importa: o site organiza por data e esconde sozinho o que já passou."
+            fields:
+              - {name: data, label: Data, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, picker_utc: true}
+              - {name: horario, label: Horário, widget: string, required: false, hint: "Ex.: 19h ou 8h às 12h"}
+              - {name: titulo, label: Nome do evento ou cobertura, widget: string}
+              - {name: local, label: Local, widget: string, required: false}
+              - {name: descricao, label: Descrição, widget: text, required: false}
+              - {name: tipo, label: Etiqueta, widget: select, default: "Aberto ao público",
+                 options: ["Aberto ao público", "Cobertura", "Gravação", "Oficina", "Inscrições abertas", "Inscrições em breve"]}
+              - {name: exemplo, label: "É evento de exemplo?", widget: boolean, default: false}

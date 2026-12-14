@@ -1,0 +1,49 @@
+{
+  "eventos": [
+    {
+      "data": "2027-01-15",
+      "horario": "",
+      "titulo": "Lançamento do Raízes e Vozes",
+      "local": "Orla de Almeirim",
+      "descricao": "Exibição dos primeiros vídeos",
+      "tipo": "Aberto ao público",
+      "exemplo": true
+    },
+    {
+      "data": "2027-02-07",
+      "horario": "",
+      "titulo": "Roda de saberes: artesanato",
+      "local": "",
+      "descricao": "Encontro com artesãos e gravação da série Mãos que Criam",
+      "tipo": "Gravação",
+      "exemplo": true
+    },
+    {
+      "data": "2027-03-21",
+      "horario": "",
+      "titulo": "Vozes da Orla na comunidade",
+      "local": "",
+      "descricao": "Gravação itinerante com moradores da beira do rio",
+      "tipo": "Gravação",
+      "exemplo": true
+    },
+    {
+      "data": "2027-04-18",
+      "horario": "",
+      "titulo": "Oficina de celular e vídeo",
+      "local": "",
+      "descricao": "Para jovens que querem contar histórias do seu bairro",
+      "tipo": "Inscrições em breve",
+      "exemplo": true
+    },
+    {
+      "data": "2027-05-30",
+      "horario": "",
+      "titulo": "Mostra Raízes e Vozes",
+      "local": "",
+      "descricao": "Sessão com os episódios da temporada e conversa com os personagens",
+      "tipo": "Aberto ao público",
+      "exemplo": true
+    }
+  ]
+}

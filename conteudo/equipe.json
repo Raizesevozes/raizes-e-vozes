@@ -1,0 +1,74 @@
+{
+  "integrantes": [
+    {
+      "foto": "",
+      "nome": "Joanny",
+      "funcao": "Idealizadora e diretora geral",
+      "grupo": "Diretoria",
+      "descricao": "Criou o Raízes e Vozes e conduz o projeto, da ideia a cada nova história.",
+      "instagram": "@joannyml",
+      "obs": "",
+      "exemplo": false
+    },
+    {
+      "foto": "",
+      "nome": "Kendrya",
+      "funcao": "Diretora de produção",
+      "grupo": "Diretoria",
+      "descricao": "Organiza gravações, agenda e logística para cada história sair do papel.",
+      "instagram": "@kendybap91",
+      "obs": "",
+      "exemplo": false
+    },
+    {
+      "foto": "",
+      "nome": "Alexandre",
+      "funcao": "Diretor de audiovisual",
+      "grupo": "Diretoria",
+      "descricao": "Responsável pela linguagem visual, captação e qualidade dos vídeos.",
+      "instagram": "@marques__alexandre",
+      "obs": "",
+      "exemplo": false
+    },
+    {
+      "foto": "/img/uploads/bibica.jpg",
+      "nome": "Bibica",
+      "funcao": "Coreógrafo e comunicador",
+      "grupo": "Comunicação",
+      "descricao": "Leva a dança e a comunicação para perto do público e dos personagens.",
+      "instagram": "@eobica",
+      "obs": "",
+      "exemplo": false
+    },
+    {
+      "foto": "/img/uploads/iandra.jpg",
+      "nome": "Iandra",
+      "funcao": "Comunicadora",
+      "grupo": "Comunicação",
+      "descricao": "Apresenta o projeto e conduz as conversas com os personagens, aproximando o público de cada história.",
+      "instagram": "@iandra___sarraff",
+      "obs": "",
+      "exemplo": false
+    },
+    {
+      "foto": "",
+      "nome": "Regis",
+      "funcao": "Apoio master da produção",
+      "grupo": "Apoio",
+      "descricao": "Dá suporte em todas as frentes da produção, nos bastidores e no set.",
+      "instagram": "@regis_sousa_4",
+      "obs": "",
+      "exemplo": false
+    },
+    {
+      "foto": "",
+      "nome": "Paulo",
+      "funcao": "Diretor de marketing, videomaker e comunicador",
+      "grupo": "Diretoria",
+      "descricao": "Cuida da divulgação, grava, edita e cria os conteúdos do projeto.",
+      "instagram": "@paulo_vinny_pa",
+      "obs": "",
+      "exemplo": false
+    }
+  ]
+}

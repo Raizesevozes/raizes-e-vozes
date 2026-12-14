@@ -1,0 +1,39 @@
+{
+  "series": [
+    {
+      "titulo": "Mãos que Criam",
+      "descricao": "Artesãos e o caminho de cada peça, da matéria-prima ao acabamento.",
+      "capa": "",
+      "link": "",
+      "exemplo": true
+    },
+    {
+      "titulo": "Vozes da Orla",
+      "descricao": "Gente da beira do rio contando a vida em Almeirim.",
+      "capa": "",
+      "link": "",
+      "exemplo": true
+    },
+    {
+      "titulo": "Mestres e Saberes",
+      "descricao": "Quem guarda remédios da mata, rezas, receitas e festas.",
+      "capa": "",
+      "link": "",
+      "exemplo": true
+    },
+    {
+      "titulo": "Palco Aberto",
+      "descricao": "Músicos, dançarinos e artistas da cidade em apresentações gravadas.",
+      "capa": "",
+      "link": "",
+      "exemplo": true
+    },
+    {
+      "titulo": "Bastidores",
+      "descricao": "Como a equipe grava, edita e transforma conversa em história.",
+      "capa": "",
+      "link": "",
+      "exemplo": true
+    }
+  ]
+}
