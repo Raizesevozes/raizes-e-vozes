@@ -2,7 +2,7 @@
 # >>> TROQUE a linha "repo" pelo seu usuário do GitHub e o nome do repositório <<<
 backend:
   name: github
-  repo: SEU-USUARIO/raizes-e-vozes
+  repo: Raizesevozes/raizes-e-vozes
   branch: main
   commit_messages:
     create: "Painel: cria {{collection}} “{{slug}}”"
