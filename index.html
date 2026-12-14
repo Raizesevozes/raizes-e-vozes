@@ -75,7 +75,7 @@ section{position:relative;padding:var(--pad-y) var(--pad-x)}
 .slider a.act{opacity:1;color:var(--brand);filter:none}
 .slider .dot{flex:none;width:5px;height:5px;border-radius:50%;background:var(--ink);opacity:.3}
 .hero .cap{position:absolute;z-index:3;left:50%;top:calc(56% + 92px);transform:translateX(-50%);width:min(560px,88%);text-align:center;font:300 17px/1.6 var(--f-wide);color:var(--ink2)}
-.hero .low{position:absolute;z-index:3;left:var(--pad-x);right:var(--pad-x);bottom:26px;display:flex;justify-content:space-between;align-items:end;font:400 11.5px var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+.hero .low{position:absolute;z-index:3;left:var(--pad-x);right:var(--pad-x);bottom:84px;display:flex;justify-content:space-between;align-items:end;font:400 11.5px var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
 .hero .low a{text-decoration:none}.chev{width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:1px solid var(--lineD);animation:bob 2.4s ease-in-out infinite}
 @keyframes bob{50%{transform:translateY(6px)}}
 .hero .coord{position:absolute;z-index:3;right:var(--pad-x);top:16%;writing-mode:vertical-rl;font:400 11px var(--f-mono);letter-spacing:.2em;color:var(--ink2)}
@@ -86,7 +86,7 @@ section{position:relative;padding:var(--pad-y) var(--pad-x)}
 .energy .ttl img{height:clamp(46px,6vw,80px);width:auto}
 .energy .ttl .bar{width:1px;height:56px;background:var(--line)}
 .energy .ttl h2{font-size:clamp(22px,3.4vw,46px)}
-.energy .low{position:absolute;z-index:2;left:var(--pad-x);right:var(--pad-x);bottom:26px;display:flex;justify-content:space-between;gap:20px;font:400 11.5px var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--t3)}
+.energy .low{position:absolute;z-index:2;left:var(--pad-x);right:var(--pad-x);bottom:84px;display:flex;justify-content:space-between;gap:20px;font:400 11.5px var(--f-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--t3)}
 /* essência */
 .man{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(28px,5vw,90px);align-items:start}
 .man-side p{color:var(--t2);margin-bottom:16px;font-size:16.5px}
@@ -173,7 +173,7 @@ footer .bar img{height:44px;width:auto}
 footer .tiny{max-width:var(--max);margin:16px auto 0;font:400 11.5px var(--f-mono);color:var(--ink2)}
 .rv{opacity:0;transform:translateY(40px);filter:blur(6px);transition:opacity 1.1s var(--ease),transform 1.2s var(--ease),filter 1s var(--ease)}.rv.in{opacity:1;transform:none;filter:none}
 @media(max-width:980px){.top .links{display:none}.man,.two{grid-template-columns:1fr}footer .cols{grid-template-columns:1fr 1fr}.cal li{grid-template-columns:96px minmax(0,1fr)}.cal .chip{grid-column:2;justify-self:start}.cal .d{font-size:36px}}
-@media(max-width:600px){body{font-size:16px}.row{grid-template-columns:1fr}.hero .coord{display:none}.slider{top:60%}.hero .cap{top:calc(60% + 86px);font-size:15.5px}.energy .ttl{flex-direction:column;align-items:flex-start;gap:14px}.energy .ttl .bar{display:none}.slider a{letter-spacing:.3em}.hero .low{font-size:10.5px;letter-spacing:.08em}.hero .low>a:first-child{white-space:nowrap}.energy .low{left:0;right:0;bottom:0;padding:48px var(--pad-x) 22px;font-size:10.5px;letter-spacing:.08em;white-space:nowrap;background:linear-gradient(transparent,rgba(4,17,13,.92) 55%)}}
+@media(max-width:600px){body{font-size:16px}.row{grid-template-columns:1fr}.hero .coord{display:none}.slider{top:60%}.hero .cap{top:calc(60% + 86px);font-size:15.5px}.energy .ttl{flex-direction:column;align-items:flex-start;gap:14px}.energy .ttl .bar{display:none}.slider a{letter-spacing:.3em}.hero .low{font-size:10.5px;letter-spacing:.08em}.hero .low>a:first-child{white-space:nowrap}.energy .low{left:0;right:0;bottom:0;padding:48px var(--pad-x) 80px;font-size:10.5px;letter-spacing:.08em;white-space:nowrap;background:linear-gradient(transparent,rgba(4,17,13,.92) 55%)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.rv{opacity:1;transform:none;filter:none}html{scroll-behavior:auto}}
 </style>
 </head>
