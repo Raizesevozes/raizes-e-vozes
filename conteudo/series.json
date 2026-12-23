@@ -3,9 +3,15 @@
     {
       "titulo": "Raízes de um Artista - Episódio 1 - Elza SIlva",
       "descricao": "Nesse primeiro episódio temos a tragetória da nossa querida cantora Elza Silva, marcada por grandes histórias.",
-      "capa": "/img/uploads/saveclip.app_958296911_18124335680059931_8223140151236486921_n.jpg",
+      "capa": "/img/uploads/saveclip.app_958216835_18123278618059931_633298659614036532_n.jpg",
       "link": "",
       "exemplo": true
+    },
+    {
+      "exemplo": false,
+      "titulo": "Mãos que Carregam Cultura - Episódio 1 - cruz_jooh ",
+      "capa": "/img/uploads/saveclip.app_958905737_18124448210059931_6388370127386517132_n.jpg",
+      "descricao": "Vamos conhecer uma pouco da história e do trabalho de quem agregam para a nossa cultura e artesanato."
     }
   ]
 }
